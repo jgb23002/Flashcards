@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "roster-flashcards"
+version = "0.1.0"
+description = "Convert saved HTML rosters to Anki flashcards (photo↔name) and CSV."
+requires-python = ">=3.10"
+dependencies = [
+  "beautifulsoup4>=4.12.3",
+  "lxml>=5.2.2",
+  "requests>=2.32.3",
+  "genanki>=0.13.1",
+  "python-slugify>=8.0.4",
+]
+
+[project.scripts]
+roster-flashcards = "roster_flashcards.cli:main"
